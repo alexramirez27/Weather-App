@@ -1,1 +1,3 @@
-Webpack template for future repositories.
+Weather App
+
+Project Assignment for the JavaScript Course of The Odin Project.
