@@ -54,34 +54,34 @@
     </header>
     <main>
         <div class="container-main">
-            <div class="container-data">
+            <div class="container-data viewable">
                 <div class="data-condition">
                     <h2><span class="emoji">🌡️</span>&nbsp;Temperature:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="temperature" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">🥵</span>&nbsp;Feels Like:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="feels-like" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">☁️</span>&nbsp;Conditions:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="conditions" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">💧</span>&nbsp;Humidity:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="humidity" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">🌬️</span>&nbsp;Wind:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="wind-speed" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">🌂</span>&nbsp;Chance of Precipitation:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="precip-chance" class="data-response">87</h2>
                 </div>
                 <div class="data-condition">
                     <h2><span class="emoji">🌧️</span>&nbsp;Precipitation Type:</h2>
-                    <h2 class="data-response">87</h2>
+                    <h2 id="precip-type" class="data-response">87</h2>
                 </div>
             </div>
             <div class="container-form">
@@ -92,7 +92,7 @@
                             <label for="city">City:</label>
                             <input type="text" id="city" name="city" placeholder="e.g. London" required>
                         </div>
-                        <!-- <p class="valid">A city must be entered!</p> -->
+                        <p id="error-paragraph" class="valid">A city must be entered!</p>
                     </div>
                     <div class="dialog-btns">
                         <button type="button" class="reset-btn dark-btn">Reset</button>
@@ -100,11 +100,11 @@
                     </div>
                 </form>
                 <div id="div-change-units">
-                    <button id="temp-unit">Change to Fahrenheit</button>
-                    <button id="meas-unit">Change to Imperial</button>
+                    <button id="temp-unit" class="viewable">Change to Celsius</button>
+                    <button id="meas-unit" class="viewable">Change to Metric</button>
                 </div>
             </div>
-            <div class="container-gif">
+            <div class="container-gif viewable">
                 <img alt="Weather icon">
             </div>
         </div>
