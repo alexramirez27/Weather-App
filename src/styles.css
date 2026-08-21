@@ -23,7 +23,7 @@ body {
   background-color: var(--light-background, white);
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 header {
@@ -97,9 +97,9 @@ footer svg {
 }
 
 .container-main > div {
-  height: 600px;
-  width: 550px;
-  /* outline: 1px solid orange; */
+  min-height: 600px; 
+  width: 100%;
+  max-width: 550px;
 }
 
 .container-data {
